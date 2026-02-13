@@ -3,6 +3,11 @@ MCP Insurance Claims AI Agent — Streamlit Dashboard
 Main entry point. Run: streamlit run dashboard/app.py
 """
 
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent.parent))
+
 import streamlit as st
 
 st.set_page_config(
@@ -33,11 +38,11 @@ st.sidebar.markdown(
 
 # Route to pages
 if page == "Dashboard":
-    from dashboard.pages import dashboard_page
+    from dashboard.views import dashboard_page
     dashboard_page.render()
 elif page == "Chat with Agent":
-    from dashboard.pages import chat_page
+    from dashboard.views import chat_page
     chat_page.render()
 elif page == "Claims Explorer":
-    from dashboard.pages import explorer_page
+    from dashboard.views import explorer_page
     explorer_page.render()

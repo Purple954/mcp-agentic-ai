@@ -169,7 +169,7 @@ mcp-agentic-ai/
 │   └── tool_definitions.py    # MCP → Claude tool format converter
 ├── dashboard/
 │   ├── app.py                 # Streamlit entry point
-│   ├── pages/
+│   ├── views/
 │   │   ├── dashboard_page.py  # KPIs + charts
 │   │   ├── chat_page.py       # AI chat interface
 │   │   └── explorer_page.py   # Filterable claims table
